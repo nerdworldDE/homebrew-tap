@@ -1,8 +1,8 @@
 class CodexAccountdeck < Formula
   desc "Manage Codex accounts, quotas, and local thread search and resume"
   homepage "https://github.com/nerdworldDE/codex-accountdeck"
-  url "https://github.com/nerdworldDE/codex-accountdeck/releases/download/v1.3.0/codex_accountdeck-1.3.0.tar.gz"
-  sha256 "5ed651e49670733179d4341ac0406569bf5de5e56c2ac0d75d57eb520047e594"
+  url "https://github.com/nerdworldDE/codex-accountdeck/releases/download/v1.4.0/codex_accountdeck-1.4.0.tar.gz"
+  sha256 "619a6da77239980bd46f535d135e4f875de67c7b5942c7eaffbacf262f77d3c2"
   license "MIT"
 
   depends_on "python@3.14"
